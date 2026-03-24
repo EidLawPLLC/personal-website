@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" width="600" height="180">
+  <!-- Icon circle -->
+  <circle cx="80" cy="90" r="70" fill="#EDEDED"/>
+  <!-- Scale post -->
+  <line x1="80" y1="40" x2="80" y2="100" stroke="#1C1914" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Scale beam -->
+  <line x1="48" y1="52" x2="112" y2="52" stroke="#1C1914" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Top triangle -->
+  <polygon points="80,37 76,42 84,42" fill="#1C1914"/>
+  <!-- Left pan strings -->
+  <line x1="48" y1="52" x2="44" y2="72" stroke="#1C1914" stroke-width="1.8"/>
+  <line x1="48" y1="52" x2="60" y2="72" stroke="#1C1914" stroke-width="1.8"/>
+  <!-- Right pan strings -->
+  <line x1="112" y1="52" x2="100" y2="72" stroke="#1C1914" stroke-width="1.8"/>
+  <line x1="112" y1="52" x2="116" y2="72" stroke="#1C1914" stroke-width="1.8"/>
+  <!-- Left pan -->
+  <path d="M40,72 Q52,80 64,72" fill="none" stroke="#1C1914" stroke-width="2" stroke-linecap="round"/>
+  <!-- Right pan -->
+  <path d="M96,72 Q108,80 120,72" fill="none" stroke="#1C1914" stroke-width="2" stroke-linecap="round"/>
+  <!-- Left hand/leaf -->
+  <path d="M45,110 Q50,98 62,96 Q70,94 74,99 Q70,104 62,106 Q54,108 48,114 Q42,120 45,126" fill="none" stroke="#1C1914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60,98 Q58,103 54,106" fill="none" stroke="#1C1914" stroke-width="1.2"/>
+  <path d="M66,97 Q63,102 59,105" fill="none" stroke="#1C1914" stroke-width="1.2"/>
+  <!-- Right hand/leaf -->
+  <path d="M115,110 Q110,98 98,96 Q90,94 86,99 Q90,104 98,106 Q106,108 112,114 Q118,120 115,126" fill="none" stroke="#1C1914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M100,98 Q102,103 106,106" fill="none" stroke="#1C1914" stroke-width="1.2"/>
+  <path d="M94,97 Q97,102 101,105" fill="none" stroke="#1C1914" stroke-width="1.2"/>
+  <!-- Base curve -->
+  <path d="M62,126 Q80,135 98,126" fill="none" stroke="#1C1914" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Text: Eid Law -->
+  <text x="175" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="bold" fill="#1C1914">Eid Law</text>
+  <!-- Tagline -->
+  <text x="178" y="118" font-family="'Segoe UI', Arial, sans-serif" font-size="22" fill="#1C1914" letter-spacing="1">Your Arizona Advocate</text>
+</svg>

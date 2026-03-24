@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <circle cx="100" cy="100" r="90" fill="#EDEDED"/>
+  <!-- Scale post -->
+  <line x1="100" y1="45" x2="100" y2="110" stroke="#1C1914" stroke-width="3" stroke-linecap="round"/>
+  <!-- Scale beam -->
+  <line x1="60" y1="60" x2="140" y2="60" stroke="#1C1914" stroke-width="3" stroke-linecap="round"/>
+  <!-- Top triangle -->
+  <polygon points="100,42 95,48 105,48" fill="#1C1914"/>
+  <!-- Left pan strings -->
+  <line x1="60" y1="60" x2="55" y2="85" stroke="#1C1914" stroke-width="2"/>
+  <line x1="60" y1="60" x2="75" y2="85" stroke="#1C1914" stroke-width="2"/>
+  <!-- Right pan strings -->
+  <line x1="140" y1="60" x2="125" y2="85" stroke="#1C1914" stroke-width="2"/>
+  <line x1="140" y1="60" x2="145" y2="85" stroke="#1C1914" stroke-width="2"/>
+  <!-- Left pan -->
+  <path d="M50,85 Q65,95 80,85" fill="none" stroke="#1C1914" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Right pan -->
+  <path d="M120,85 Q135,95 150,85" fill="none" stroke="#1C1914" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Left hand/leaf -->
+  <path d="M55,125 Q60,110 75,108 Q85,106 90,112 Q85,118 75,120 Q65,122 58,130 Q50,138 55,145" fill="none" stroke="#1C1914" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Left leaf veins -->
+  <path d="M72,112 Q70,118 65,122" fill="none" stroke="#1C1914" stroke-width="1.5"/>
+  <path d="M80,110 Q75,116 70,120" fill="none" stroke="#1C1914" stroke-width="1.5"/>
+  <!-- Right hand/leaf -->
+  <path d="M145,125 Q140,110 125,108 Q115,106 110,112 Q115,118 125,120 Q135,122 142,130 Q150,138 145,145" fill="none" stroke="#1C1914" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Right leaf veins -->
+  <path d="M128,112 Q130,118 135,122" fill="none" stroke="#1C1914" stroke-width="1.5"/>
+  <path d="M120,110 Q125,116 130,120" fill="none" stroke="#1C1914" stroke-width="1.5"/>
+  <!-- Base -->
+  <path d="M80,145 Q100,155 120,145" fill="none" stroke="#1C1914" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

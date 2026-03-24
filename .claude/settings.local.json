@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:jenniferrebholz.com)",
+      "Bash(find /tmp -name *.png -maxdepth 5)",
+      "Bash(find /private/var/folders -name *.png -mmin -30 -maxdepth 8)",
+      "Read(//Users/benjamineid/Desktop/**)",
+      "Read(//Users/benjamineid/Downloads/**)"
+    ]
+  }
+}
